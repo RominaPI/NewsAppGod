@@ -225,7 +225,7 @@ fun HomeScreen() {
         }
 
         Text(
-            text = "Alrededor del mundo",
+            text = "Alrededor del header mundo",
             fontWeight = FontWeight.Bold,
             fontSize = 20.sp,
             color = Color.Black
